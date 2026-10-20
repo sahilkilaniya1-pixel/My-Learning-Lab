@@ -1,2 +1,0 @@
--- Topic: Easy Level Solutions
-
